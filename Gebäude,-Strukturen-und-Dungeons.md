@@ -93,3 +93,8 @@
 ## * Castle in the Sky
 > Eine schwebende insel
 ![2021-06-22_00](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/b84f6add-3864-4418-8292-c07d23906ac3)
+
+## * Awesome Dungeon Nether edition
+> Spawned große Dungeons im nether.
+![unknown](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1e1e2d88-e32d-4184-9446-153ca8ded0e4)
+
