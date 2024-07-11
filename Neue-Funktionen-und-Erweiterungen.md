@@ -53,4 +53,12 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Fügt ein Vertrauenssystem für Piglins hizu, damit man sich mit denen anfreunden, Items tauschen etc. kann.
 ![2020-12-05_22](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/fb28b53d-4898-45ab-bdb3-ac9164bc8e62)
 
+## * More Mob Variants
+> Viele verschiedene Varianten von Tieren
+![cows](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/3047d6c3-afd5-44bd-ac8f-8bc7791a2622)
+
+## * Mouse Tweaks
+> Erweitert Möglichkeiten um mit der Maus Items aufzunehmen und abzulgen in Menüs.
+![NCRED](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/0690a840-e8fb-4d19-86bd-594911cf33d4)
+
 
