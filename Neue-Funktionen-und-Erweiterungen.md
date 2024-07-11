@@ -44,6 +44,11 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Trims für Rüstungen haben jetzt einen Effekt (Strength, Speed, Luck etc.)
 ![trimseffects-2](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/355b6a39-7232-4f45-a21a-035922c242ca)
 
+## * Reimagined Trims
+> Für trims braucht man normalerweise diamanten zum duplizieren, mit dieser Mod haben die meisten ein eigenes rezept zum Vervielfachen.
+![638402818516475116](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5d27c74e-e1aa-41aa-87ba-81f366c87838)
+
+
 ## * Sapience
 > Fügt ein Vertrauenssystem für Piglins hizu, damit man sich mit denen anfreunden, Items tauschen etc. kann.
 ![2020-12-05_22](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/fb28b53d-4898-45ab-bdb3-ac9164bc8e62)
