@@ -1,3 +1,8 @@
+## * Farmers Delight
+> Viele Rezepte fürs Kochen. Fügt Pfanne, Kochtopf und Messer hinzu.
+![food-list](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/103a8f24-cdef-4abd-873c-50b7c537fe7f)
+
+
 ## * Vintage Delight
 > Addon für Farmers Delight, fügt neue Lebensmittel hinzu wie Marmelade, Eingelegte Gürkchen etc.
 ![2023-12-13-03-39-18](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c43b0dcd-cfac-4ac4-bea6-4492e690c6f9)
@@ -14,4 +19,15 @@
 > Addon für Farmers Delight für Rezepte von Nahrung aus Ozeanen.
 ![odpics](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/a2b2d608-ea89-4010-bb77-e45277c68468)
 
+## * Festive Delight
+> Addon für Farmers Delight für Kekse, Weihnachtsbraten etc.
+![tab](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/3e178d01-6c82-418c-9a19-b539c8bfe8b7)
+
+## * Ender's Delight
+> Addon für Farmers Delight für Nahrung aus dem Ende.
+![2023-02-15_22](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4c3b9b79-fd50-4430-b161-b1e8e79cb411)
+
+## * Egg Delight
+> Addon für Farmers Delight für Eierrezepte.
+![2024-03-24_13](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/6195dd33-1430-47fc-8128-1ef7df62467d)
 
