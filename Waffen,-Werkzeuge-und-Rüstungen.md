@@ -12,9 +12,18 @@ Mods für Waffen, Werkzeuge und Rüstugen.
 > Sind einfach verschiedene Waffen.
 ![screenshot-2023-11-02-211446](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1df49ea0-d3bb-4c7e-b9eb-e2cc7c0ed655)
 
+## * Immersive Armors
+> Rüßtungen aus verschiedenen Materialien wie Holz, Knochen etc.
+![banner](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/734f21ea-127f-494e-894e-8ac3e5b58ffe)
+
+
 ## * Shield Expansion
 > Fügt verschiedene Schilder hinzu. Mit kleinen Schildern kann man beim Blocken schneller laufen!
 ![apaKxGM](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/e8a4b8a1-5fbd-44a3-8fd8-96a16e1bf888)
+
+## * Lucky's Armory
+> Upgrades für Leder, Eisen und Diamandrüstungen!
+![2024-04-22_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/cdee0e90-ab48-4614-b6a3-9bc40a5c3dfb)
 
 
 ## * Advanced Netherite
