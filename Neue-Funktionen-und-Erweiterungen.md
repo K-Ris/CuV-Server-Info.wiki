@@ -10,6 +10,11 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Viele neue Gegenstände wie Globus, Lampen, Säcke etc.
 ![ZpeKQZQ](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/06bb5814-8586-4093-a061-83229eb9418c)
 
+## * Bountiful
+> Man kann durch diesen Block Aufträge erledigen und bekommt Belohnungen. Spawnen manchmal in Villages.
+![2018-12-24_03](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/2e78b067-a902-4f32-8e92-190cf197a7d4)
+
+
 ## * Connectible Chains
 > Man kann Zäune mit Ketten verbinden.
 ![2022-01-14_22 03 12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8d1e84e0-35c6-41e3-b28f-a0a03cac2575)
