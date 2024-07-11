@@ -10,6 +10,19 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Viele neue Gegenstände wie Globus, Lampen, Säcke etc.
 ![ZpeKQZQ](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/06bb5814-8586-4093-a061-83229eb9418c)
 
+## * Paraglider
+> Ein Paragleiter mit Ausdauersystem welches man mit Spiritorbs erweitern kann.
+![2020-08-19-23_32_12-000141](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8bacf344-409b-48ed-8bdf-9028cd6f7b91)
+
+## * Physics Mod
+> Gegner zerspringen beim Tod, Regen ist realistischer und es gibt mehr Partikel.
+![mob_fracturing](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/d50e7602-b954-49d5-af09-84df9e9f45bb)
+
+## * Pierce Arrow
+> Pfeile bleiben stecken
+![2021-07-17_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/98bc8754-07ac-4684-bec5-9f1d27b8d4cf)
+
+
 ## * Sophisticated Backpacks
 > Rucksäcke welche man mit modulen aufrüsten kann.
 ![backpack_colors_alt](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/6a2c528c-fbf5-4bcc-90ff-ee2b00a8af57)
