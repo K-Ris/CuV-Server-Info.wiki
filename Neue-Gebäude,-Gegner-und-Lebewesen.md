@@ -9,6 +9,8 @@
 
 ## * Galosphere
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
+![2023-05-29_16](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f3a6311f-f28e-4b72-84c9-7cf35f951a94)
+
 
 ## * The Aether
 > Himmelsdimmension. Kann durch Glowstone Portale erreicht werden.
