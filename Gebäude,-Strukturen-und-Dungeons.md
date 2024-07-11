@@ -58,3 +58,7 @@
 ## * Red’s More Structures
 > Verschiedene Strukturen
 ![2022-07-06_16](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ebc9b9c4-04d9-48fd-9ffb-8303780248a8)
+
+## * MVS - Moog's Voyager Structures
+> Verschiedene Burgen, Ruinen etc.
+![one](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/08286771-1e93-4228-bd2a-689d4babb0c4)
