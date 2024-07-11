@@ -2,7 +2,6 @@
 ## * Plenty of Golems
 > Fügt viele verschiedene Golems hinzu welche man aus unterschiedlichen Materialien herstellen kann.
 > Eine liste der möglichen Kombinationen ist hier: https://www.curseforge.com/minecraft/mc-mods/plenty-of-golems
-
 ![](https://i.postimg.cc/8ktY687h/Po-G-Render.webp)
 
 
