@@ -10,3 +10,8 @@
 ## * The Aether: Redux
 > Addon für The Aether, updated Biome, Gegner und Items.
 ![creature_models](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/39b51879-f724-4884-acab-1312999a25e0)
+
+## * Blue Skies
+> 2 Neue dimensionen mit eigene Blöcke, Items und Bosse.
+![everbright-slushlands-2](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/d813d2d5-cadb-4d89-8e81-eee635a3f349)
+
