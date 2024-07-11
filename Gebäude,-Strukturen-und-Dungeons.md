@@ -12,6 +12,10 @@
 > Battletowers mit Boss auf der Spitze. Die Türme stürzen ein wenn der Boss tot ist!
 ![Q0ph9YH](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/9c72809f-65de-4b05-9fb7-bf1551a5b98d)
 
+## * Aquamirae
+> In kalten Ozeangebieten gibt es Schiffwracks welche Notizen mit einer kurzen Story haben die in einem Bossfight enden.
+![cover](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/6ed1ed1a-4c0e-404a-9017-3898df8d1fbf)
+
 
 ## * Galosphere
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
