@@ -20,6 +20,11 @@
 > Rahmen für items um anzuzeigen wie selten sie sind.
 ![beforeafter](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1395ddd7-2196-49c7-a212-8a214486c7b3)
 
+## * Item Borders
+> Umrahmt Items um anzuzeigen wie selten sie sind.
+![637640874948180814](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c4019e79-7c27-44db-a18c-ff7c46e04195)
+
+
 ## * Just Enough Items (JEI)
 > Zeigt alle möglichen Blöcke und Rezepte an.
 ![thzzdin](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4520eb8a-ded2-49f5-aa90-b7fde774178f)
