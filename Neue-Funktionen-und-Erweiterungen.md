@@ -135,3 +135,7 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 ## * Crafting Tweaks
 > Buttons im Crafting Menü um die Items auszugleichen, etc.
 ![ctbalance](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/a4791b41-6f66-4291-ab08-95c54319d02d)
+
+## * CERBON's Better Totem of Undying 
+> Totem funktionier besser mit dieser Mod
+
