@@ -1,3 +1,5 @@
+
+
 ## * Royal Variations
 > Königliche Varianten von Zombies, Skeletten und Creepern. Fügt auch items hinzu wie eine Krone, Szepter etc.
 ![screenshot_zom](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f2ed7244-4766-439d-b1b7-2199509c1c45)
@@ -10,6 +12,9 @@
 > Interessante Bossgegner
 ![mowzies-mobs-splash-art](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/0fdbffb6-7461-4145-ad4d-027f444d260b)
 
+## * Mutant Monsters
+> Große Mutanten welche überall spawnen können, sind aber selten.
+![1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/826fd6c4-9803-47f1-9b40-363bfc2b146c)
 
 ## * The Pillager Legion
 > Fügt Illager Legionäre hinzu mit Schlößer und Items.
