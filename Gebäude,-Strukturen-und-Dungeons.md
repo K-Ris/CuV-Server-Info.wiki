@@ -4,6 +4,10 @@
 > Große dungeons mit eingangstüren welche Knöpfe haben die man in der richtigen Reihenfolge drücken muss um reinzukommen.
 ![2023-04-23_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/976ddd06-600f-4530-82d7-a9c34eea3d59)
 
+## * Masik's Puzzle Dungeon
+> Dungeon in Jungle Biome in welchen man Rätsel lösen muss um weiter zu kommen. Sehr selten! Man muss eine karte finden in Schiffruinen um den Dungeon zu finden.
+![u03Kkmb](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/20959075-33af-4363-8a3d-5dbfcc6396af)
+
 
 ## * Galosphere
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
@@ -62,3 +66,7 @@
 ## * MVS - Moog's Voyager Structures
 > Verschiedene Burgen, Ruinen etc.
 ![one](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/08286771-1e93-4228-bd2a-689d4babb0c4)
+
+## * Medieval Buildings (end)
+> Mittelalter Gebäude für das Ende
+![medieval-buildings](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4132ab79-85f4-419a-9a99-c3244ebca13e)
