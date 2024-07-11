@@ -94,4 +94,8 @@
 
 ## * Dungeons and Taverns
 > Fügt eine Taverne/ein Gasthaus hinzu indem man eine Karte zu verschiendene Dungeons finden kann.
-https://cdn.modrinth.com/data/tpehi7ww/images/af2bf4d1adf04c85a9347a380bc34d927a4f83bc.png
+![](https://cdn.modrinth.com/data/tpehi7ww/images/af2bf4d1adf04c85a9347a380bc34d927a4f83bc.png)
+
+## * Dungeon Now Loading 1%
+> Fügt einen großen Dungeon hinzu
+![637921889895104623](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ae10431f-8934-4aee-95b0-67e9261e1380)
