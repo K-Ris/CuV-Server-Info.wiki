@@ -8,6 +8,10 @@
 > Königliche Varianten von Zombies, Skeletten und Creepern. Fügt auch items hinzu wie eine Krone, Szepter etc.
 ![screenshot_zom](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f2ed7244-4766-439d-b1b7-2199509c1c45)
 
+## * Alex's Mobs
+> Viele verschiedene Tiere und Monster.
+![Se0dRBJ](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f1134b2c-2886-4488-be4a-555ca127a10b)
+
 ## * Ribbits
 > Frösche die tanzen und eine kleine Siedlung haben.
 ![BLLNBwE](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8b247af6-7f89-4681-94de-7ffe42a273a4)
