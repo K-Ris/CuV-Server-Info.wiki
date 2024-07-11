@@ -14,6 +14,10 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Man kann Zäune mit Ketten verbinden.
 ![2022-01-14_22 03 12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8d1e84e0-35c6-41e3-b28f-a0a03cac2575)
 
+## * Mage Flame
+> Fliegende Fackel
+![638101901820668881](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/cf1f7e03-d8f9-48a1-a94b-8cec899db129)
+
 ## * Physics Mod
 > Gegner zerspringen beim Tod, Regen ist realistischer und es gibt mehr Partikel.
 ![mob_fracturing](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/d50e7602-b954-49d5-af09-84df9e9f45bb)
@@ -21,6 +25,11 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 ## * Pierce Arrow
 > Pfeile bleiben stecken
 ![2021-07-17_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/98bc8754-07ac-4684-bec5-9f1d27b8d4cf)
+
+## * Map Atlases
+> Atlas mit Minimap.
+![M4RFrLC](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/a39f8daa-1666-4693-bc94-140fcb74f441)
+
 
 ## * Sophisticated Backpacks
 > Rucksäcke welche man mit modulen aufrüsten kann.
@@ -67,6 +76,13 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Für trims braucht man normalerweise diamanten zum duplizieren, mit dieser Mod haben die meisten ein eigenes rezept zum Vervielfachen.
 ![638402818516475116](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5d27c74e-e1aa-41aa-87ba-81f366c87838)
 
+## * Majrusz's Progressive Difficulty
+> Fügt Zombiewellen hinzu wenn man ca 100 gegner besiegt hat. Wird schwieriger wenn man das ende erreicht hat.
+![treasure_bags](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/586f2d90-e793-43da-88e9-fda77d3f1818)
+
+## * Magnum Torch
+> Fakel welche Gegner fernhält im umkreis von 64 blöcken.
+![2022-03-12_15](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/3d7d5463-e6d6-4a3b-8c1f-96abf558066b)
 
 ## * Sapience
 > Fügt ein Vertrauenssystem für Piglins hizu, damit man sich mit denen anfreunden, Items tauschen etc. kann.
