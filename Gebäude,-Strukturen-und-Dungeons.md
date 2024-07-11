@@ -50,3 +50,11 @@
 ## * Structory
 > Viele neue Gebäude, Ruinen etc.
 ![VIvl9S8](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/826f0e59-570a-4a43-96c8-354aea8f3e73)
+
+## * Repurposed Structures
+> Verwendet Gebäude und Strukturen vom Nether in der Oberwelt und umgekehrt.
+![merged](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f76b5a8e-2810-446e-9600-4fb653278165)
+
+## * Red’s More Structures
+> Verschiedene Strukturen
+![2022-07-06_16](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ebc9b9c4-04d9-48fd-9ffb-8303780248a8)
