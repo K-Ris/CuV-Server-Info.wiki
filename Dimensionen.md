@@ -1,3 +1,6 @@
+## * Deeper and Darker
+> Das portal in der Antiken Stadt kann geöffnet werden und führt in die Wardendimension.
+![ancient-temple-1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/bad5c507-9ae1-4c94-9cda-14ffad534824)
 
 ## * The Aether
 > Himmelsdimmension. Kann durch Glowstone Portale erreicht werden.
