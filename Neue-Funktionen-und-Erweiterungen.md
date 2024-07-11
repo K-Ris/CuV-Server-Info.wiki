@@ -22,6 +22,11 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Fliegende Fackel
 ![638101901820668881](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/cf1f7e03-d8f9-48a1-a94b-8cec899db129)
 
+## * Cognition
+> Fügt Gegenstand hinzu um XP zu speichern.
+![2023-12-06_12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/e5d3ba34-123b-473f-8549-5704fa81c059)
+
+
 ## * Physics Mod
 > Gegner zerspringen beim Tod, Regen ist realistischer und es gibt mehr Partikel.
 ![mob_fracturing](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/d50e7602-b954-49d5-af09-84df9e9f45bb)
