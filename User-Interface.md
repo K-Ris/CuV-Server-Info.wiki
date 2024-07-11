@@ -4,3 +4,15 @@
 > Effekte wie Vergiftungen, Wither Effekt, Stärke etc wird jetzt besser dargestellt.
 ![2021-11-02_11](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4eaa5558-fff0-4e0f-98fe-9a5999fc4b30)
 
+## * Polymorph
+> Button im Crafting Menu, Ofen und Schmiedetisch um Ergebnisse von Rezepten zu ändern.
+![smithingconflicts](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/dd327a7f-2bce-4939-9a46-7e048cb63fc3)
+
+## * Overflowing Bars
+> Fügt eine Anzeige für "Thougness" hinzu und ändert die Farben von Bonusherzen anstatt sie über der leiste anzuzeigen.
+![1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/610c5cc9-e15c-4458-ab36-f38102b19e06)
+
+## * Panorama Screen
+> Ändert den Homescreen, Loading und andere Menüs von Minecraft zu einem Panorama aus verschiedenen Mods.
+![optionsmenu](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/96c31da7-6d52-4dd0-943d-6d27fb8df89c)
+
