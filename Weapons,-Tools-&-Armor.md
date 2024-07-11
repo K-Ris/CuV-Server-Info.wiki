@@ -2,7 +2,7 @@ Mods für Waffen, Werkzeuge und Rüstugen.
 
 ## * Weaponworks
 > Sind einfach verschiedene Waffen.
-![weapon_recipes_cf](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/dd5a4c6e-76b6-41a8-9981-37be9fb1eaa2)
+![screenshot-2023-11-02-211446](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1df49ea0-d3bb-4c7e-b9eb-e2cc7c0ed655)
 
 
 ## * Xtra Arrows
