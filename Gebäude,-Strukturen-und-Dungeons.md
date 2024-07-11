@@ -1,11 +1,9 @@
 
-## * The Pillager Legion
-> Fügt Illager Legionäre hinzu mit Schlößer und Items.
-![638546556274776197](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1d80fb85-1110-4fe2-8430-533fc73ca235)
 
-## * Goblin's Tyranny
-> Spawns Dörfer welche von Goblins bewohnt sind. Die Goblins sind agressiv, aber mit einem Goblin Trank kann man das Dorf betreten.
-![description_bc4c0af5-0958-421e-a426-1575fe0ba037](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/52a4788b-48b5-44f5-91ac-01b0e0cbf502)
+## * Stalwart Dungeons
+> Große dungeons mit eingangstüren welche Knöpfe haben die man in der richtigen Reihenfolge drücken muss um reinzukommen.
+![2023-04-23_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/976ddd06-600f-4530-82d7-a9c34eea3d59)
+
 
 ## * Galosphere
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
@@ -48,3 +46,7 @@
 ## * Tax' Castle Pillager
 > Rießen Pillagerschloss.
 ![taxcp](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8dfd2470-e244-4edd-9ba3-b6ee379d3a1d)
+
+## * Structory
+> Viele neue Gebäude, Ruinen etc.
+![VIvl9S8](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/826f0e59-570a-4a43-96c8-354aea8f3e73)
