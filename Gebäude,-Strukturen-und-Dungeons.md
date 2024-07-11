@@ -94,3 +94,4 @@
 
 ## * Dungeons and Taverns
 > Fügt eine Taverne/ein Gasthaus hinzu indem man eine Karte zu verschiendene Dungeons finden kann.
+https://cdn.modrinth.com/data/tpehi7ww/images/af2bf4d1adf04c85a9347a380bc34d927a4f83bc.png
