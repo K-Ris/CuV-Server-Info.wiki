@@ -8,6 +8,10 @@
 > Dungeon in Jungle Biome in welchen man Rätsel lösen muss um weiter zu kommen. Sehr selten! Man muss eine karte finden in Schiffruinen um den Dungeon zu finden.
 ![u03Kkmb](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/20959075-33af-4363-8a3d-5dbfcc6396af)
 
+## * Keebsz's Battle Towers
+> Battletowers mit Boss auf der Spitze. Die Türme stürzen ein wenn der Boss tot ist!
+![Q0ph9YH](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/9c72809f-65de-4b05-9fb7-bf1551a5b98d)
+
 
 ## * Galosphere
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
@@ -26,6 +30,11 @@
 ## * The Lost Castle
 > Großes SChloss mit vielen Gegnern und Loot.
 ![2hvM43r](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5495a8c4-59ff-4831-a7cb-533207e32a96)
+
+## * It Takes a Pillage
+> Großes Pillager Schloss mit rießigem Keller.
+![bastille](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8e37158a-4d3d-478b-a3a4-d3dc04437b2d)
+
 
 ## * When Dungeons Arise - Seven Seas
 > Rießige Schiffe zum looten und erforschen.
