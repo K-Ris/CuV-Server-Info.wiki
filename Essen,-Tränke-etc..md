@@ -31,3 +31,6 @@
 > Addon für Farmers Delight für Eierrezepte.
 ![2024-03-24_13](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/6195dd33-1430-47fc-8128-1ef7df62467d)
 
+## * Alex's Delight
+> Addon für Farmers Delight. Fügt Rezepte von der Alex's Mobs mod hinzu (Bisonfleisch, Kängurufleisch etc.)
+
