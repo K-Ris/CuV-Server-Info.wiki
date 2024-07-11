@@ -96,4 +96,11 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Erweitert Möglichkeiten um mit der Maus Items aufzunehmen und abzulgen in Menüs.
 ![NCRED](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/0690a840-e8fb-4d19-86bd-594911cf33d4)
 
+## * Just Another Rotten Flesh to Leather Mod
+> Vier Rotten Flesh ergeben ein Prepared Flesh welches man kochen kann für Leder.
+![llG8EQR](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c6261ce6-695a-44f8-8c7f-916b6d23b020)
+
+## * Item Physics Full
+> Items und Blöcke fallen auf den Boden anstatt zu schweben.
+
 
