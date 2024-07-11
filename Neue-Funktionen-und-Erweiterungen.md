@@ -31,6 +31,10 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Fügt Gegenstand hinzu um XP zu speichern.
 ![2023-12-06_12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/e5d3ba34-123b-473f-8549-5704fa81c059)
 
+## * Better Archeology
+> Neue Dungeons in denen man Fossilien findet die man aufstellen kann.
+![MBQksdy](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1d4364ef-a4e8-4d98-a13f-8bdf94dd846a)
+
 
 ## * Physics Mod
 > Gegner zerspringen beim Tod, Regen ist realistischer und es gibt mehr Partikel.
@@ -127,4 +131,8 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 
 ## * CERBON's Better Totem of Undying 
 > Totem funktionier besser mit dieser Mod
+
+## * Backported Wolves
+> Fügt verschiedene Arten von Wölfen hinzu.
+![all-dogs](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/74b9f986-5a62-4a27-841b-e10f6f5dd7ee)
 
