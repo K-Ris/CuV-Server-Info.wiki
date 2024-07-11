@@ -41,3 +41,17 @@
 > Halloweeeeeds.
 ![638340578799643798](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/9ebaf1db-29b4-4985-b3c8-6a6dd7f8726f)
 
+## * Mokels RPG
+> Verschiedene Gengner, kleine wie Große
+![2023-11-13_14](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/72f50566-8c50-4418-b025-0ac798b897eb)
+
+## * Mokrels Bossfight: Saphyra
+> Süßer Bossgegner. Man muss altar finden.
+![mokelswitchbossthumbnail](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8183354e-b6cf-4167-8bf4-e60cdbc93fbd)
+
+## * Mokrels Bossfight: Kinora
+> Gottesanbeterin Bossfight. Greift an wenn man ihren Garten betritt.
+![2024-04-23_22](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/051e9b50-6701-4a1d-b148-7b60b6e0fe7c)
+
+
+
