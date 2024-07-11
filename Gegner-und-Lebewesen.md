@@ -6,6 +6,10 @@
 > Frösche die tanzen und eine kleine Siedlung haben.
 ![BLLNBwE](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8b247af6-7f89-4681-94de-7ffe42a273a4)
 
+## * Mowzie's Mobs
+> Interessante Bossgegner
+![mowzies-mobs-splash-art](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/0fdbffb6-7461-4145-ad4d-027f444d260b)
+
 
 ## * The Pillager Legion
 > Fügt Illager Legionäre hinzu mit Schlößer und Items.
