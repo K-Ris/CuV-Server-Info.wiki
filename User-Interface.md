@@ -16,3 +16,14 @@
 > Ändert den Homescreen, Loading und andere Menüs von Minecraft zu einem Panorama aus verschiedenen Mods.
 ![optionsmenu](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/96c31da7-6d52-4dd0-943d-6d27fb8df89c)
 
+## * LEgendary Tooltips
+> Rahmen für items um anzuzeigen wie selten sie sind.
+![beforeafter](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1395ddd7-2196-49c7-a212-8a214486c7b3)
+
+## * Just Enough Items (JEI)
+> Zeigt alle möglichen Blöcke und Rezepte an.
+![thzzdin](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4520eb8a-ded2-49f5-aa90-b7fde774178f)
+
+## * Jade
+> Zeigt ein Popup an mit dem Namen des Blocks oder Gegners den man anschaut.
+![6](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/04ab8c3d-cab5-408f-a9b2-9dba670a103f)
