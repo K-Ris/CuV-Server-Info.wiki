@@ -14,6 +14,9 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Man kann durch diesen Block Aufträge erledigen und bekommt Belohnungen. Spawnen manchmal in Villages.
 ![2018-12-24_03](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/2e78b067-a902-4f32-8e92-190cf197a7d4)
 
+## * Apotheosis
+> Spawned Bossgegner auf der welt welche Farbig umranded werden. Diese droppen spezielle Rüstungen welche mit Edelsteinen welche von allen Gegner droppen können verbessert werden.
+![gem_cutting_table](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f42b76f6-6478-4c31-bdb7-7e9e008327cb)
 
 ## * AstikorCarts Redux
 > Fügt einen Pflug, und zwei Transportkutschen hinzu welche an Pferde angebracht werden können.
@@ -69,6 +72,9 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Verschieden Items welche die Sicht blockieren oder verbessern. Es gibt Rauchgranaten, Signalpistolen, Landelichter und andere Items.
 ![08bcce50516903b8](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/33f9bc5a-9b7b-485a-b405-01ca7a913026)
 
+## * Allurement
+> Neue Verzauberungen! List hier:
+https://www.curseforge.com/minecraft/mc-mods/allurement
 
 ## * Wither Drops Netherite Templates
 > Der Wither dropped jetzt Netherite Templates damit man Diamantrüstungen zu Netheriterüstungen aufrüsten kann.
@@ -81,6 +87,10 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 ## * Reimagined Trims
 > Für trims braucht man normalerweise diamanten zum duplizieren, mit dieser Mod haben die meisten ein eigenes rezept zum Vervielfachen.
 ![638402818516475116](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5d27c74e-e1aa-41aa-87ba-81f366c87838)
+
+## * All the trims
+> Alle items können für Trimfarben verwendet werden.
+![](https://github.com/Benjamin-Norton/AllTheTrims/assets/18416784/7136a098-2701-4520-b0d6-e1c93e2f16bb)
 
 ## * Majrusz's Progressive Difficulty
 > Fügt Zombiewellen hinzu wenn man ca 100 gegner besiegt hat. Wird schwieriger wenn man das ende erreicht hat.
