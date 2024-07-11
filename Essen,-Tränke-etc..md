@@ -34,3 +34,7 @@
 ## * Alex's Delight
 > Addon für Farmers Delight. Fügt Rezepte von der Alex's Mobs mod hinzu (Bisonfleisch, Kängurufleisch etc.)
 
+## * Aether Delight
+> Addon für Farmers Delight. Fügt Rezepte von der The Aether mod hinzu.
+![aether_delight_main](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8761ed39-afc7-4ce7-9fc6-773896ee0227)
+
