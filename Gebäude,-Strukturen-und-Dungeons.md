@@ -17,16 +17,6 @@
 > Erzeugt neue Höhlenbiome tief im Untergrund und fügt viele neue Items hinzu.
 ![2023-05-29_16](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f3a6311f-f28e-4b72-84c9-7cf35f951a94)
 
-
-## * The Aether
-> Himmelsdimmension. Kann durch Glowstone Portale erreicht werden.
-![gallery1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/388bc7f6-2853-4819-8cf1-581fc3b53ecb)
-
-
-## * The Aether: Redux
-> Addon für The Aether, updated Biome, Gegner und Items.
-![creature_models](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/39b51879-f724-4884-acab-1312999a25e0)
-
 ## * The Lost Castle
 > Großes SChloss mit vielen Gegnern und Loot.
 ![2hvM43r](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5495a8c4-59ff-4831-a7cb-533207e32a96)
