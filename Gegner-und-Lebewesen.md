@@ -1,4 +1,8 @@
 
+## * Ice and Fire
+> Fügt Drachen und viele andere Mythischen Kreaturen hinzu wie zB die Hydra.
+![8](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/554cb7d4-f873-49c7-af6e-6605bf9b4d63)
+
 
 ## * Royal Variations
 > Königliche Varianten von Zombies, Skeletten und Creepern. Fügt auch items hinzu wie eine Krone, Szepter etc.
@@ -15,6 +19,15 @@
 ## * Mutant Monsters
 > Große Mutanten welche überall spawnen können, sind aber selten.
 ![1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/826fd6c4-9803-47f1-9b40-363bfc2b146c)
+
+## * Enderman Overhaul
+> Viele verschiedene Varianten von Enderman.
+![5qipNL9](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/fe5f9d9f-ee8d-4a31-a16a-2cdf96e3f5a5)
+
+
+## * Illager Invasion
+> Verschiedene Illager Varianten.
+![2](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/5fdc2d09-aa68-4da2-a385-22ece61965ec)
 
 ## * The Pillager Legion
 > Fügt Illager Legionäre hinzu mit Schlößer und Items.
