@@ -32,6 +32,10 @@
 > Viele verschiedene Spinnen Varianten
 ![2024-03-10_18](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/18242ca4-dc7a-421a-8adb-b5d05d3a6f1d)
 
+## * Born in Chaos
+> Fügt viele verschiedene Monster hinzu, es gibt auch ein paar Bosse.
+![barel](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/28f4f124-61e0-4281-855d-0ec3ec3039c0)
+
 
 ## * Illager Invasion
 > Verschiedene Illager Varianten.
@@ -74,5 +78,8 @@
 > Gottesanbeterin Bossfight. Greift an wenn man ihren Garten betritt.
 ![2024-04-23_22](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/051e9b50-6701-4a1d-b148-7b60b6e0fe7c)
 
+## * Brutal Bosses - Custom Bosses
+> Spawned Bosse welche Namen tragen und schwer zu killen sind.
+![163560063-65ac1641-3370-4703-9af6-3b5fad3c54a3](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f40fc148-ea96-43e7-b08b-6eb17cf236aa)
 
 
