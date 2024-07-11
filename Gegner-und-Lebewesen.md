@@ -24,6 +24,14 @@
 > Viele verschiedene Varianten von Enderman.
 ![5qipNL9](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/fe5f9d9f-ee8d-4a31-a16a-2cdf96e3f5a5)
 
+## * Creeper Overhaul
+> Viele verschiedene Creeper Varianten.
+![beach](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c79cce5e-3aeb-4785-ad09-8ec13863cad0)
+
+## * Canes Wonderful Spiders
+> Viele verschiedene Spinnen Varianten
+![2024-03-10_18](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/18242ca4-dc7a-421a-8adb-b5d05d3a6f1d)
+
 
 ## * Illager Invasion
 > Verschiedene Illager Varianten.
