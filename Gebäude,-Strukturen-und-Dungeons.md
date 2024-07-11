@@ -99,3 +99,7 @@
 ## * Dungeon Now Loading 1%
 > Fügt einen großen Dungeon hinzu
 ![637921889895104623](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ae10431f-8934-4aee-95b0-67e9261e1380)
+
+## * Castle in the Sky
+> Eine schwebende insel
+![2021-06-22_00](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/b84f6add-3864-4418-8292-c07d23906ac3)
