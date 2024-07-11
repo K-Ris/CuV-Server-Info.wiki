@@ -1,5 +1,9 @@
 Mods für Waffen, Werkzeuge und Rüstugen.
 
+## * More Bows: Restrung!
+> Verschiedene Bögen. Goldbogen ist der schnellste, Diamantbogen ist der stärkste.
+![MoreBowsLogo](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c064e816-c4ec-473c-b701-643be4c400f6)
+
 ## * Xtra Arrows
 > Verschiedene Pfeile.
 <img width="639" alt="arrows" src="https://github.com/K-Ris/CuV-Server-Info/assets/19341384/66e1fe26-eafc-4fda-b285-0c80fe6afdae">
@@ -7,6 +11,11 @@ Mods für Waffen, Werkzeuge und Rüstugen.
 ## * Weaponworks
 > Sind einfach verschiedene Waffen.
 ![screenshot-2023-11-02-211446](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1df49ea0-d3bb-4c7e-b9eb-e2cc7c0ed655)
+
+## * Shield Expansion
+> Fügt verschiedene Schilder hinzu. Mit kleinen Schildern kann man beim Blocken schneller laufen!
+![apaKxGM](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/e8a4b8a1-5fbd-44a3-8fd8-96a16e1bf888)
+
 
 ## * Advanced Netherite
 > Man kann Netherite Barren mit anderen Metallen kombinieren.
