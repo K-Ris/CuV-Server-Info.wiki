@@ -32,3 +32,7 @@
 ## * Jade
 > Zeigt ein Popup an mit dem Namen des Blocks oder Gegners den man anschaut.
 ![6](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/04ab8c3d-cab5-408f-a9b2-9dba670a103f)
+
+## * Enchantment Descriptions
+> Fügt Beschreibungen zu Verzauberungen hinzu.
+![enchanted_item](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/deca3700-d94a-488e-8aea-904cfec43a6a)
