@@ -14,6 +14,10 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Man kann Zäune mit Ketten verbinden.
 ![2022-01-14_22 03 12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8d1e84e0-35c6-41e3-b28f-a0a03cac2575)
 
+## * Diagonal Walls / Diagonal Fences
+> Mauern und Zäune können diagonal gesetzt werden.
+![1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ecc1ccb1-7225-49e2-b83c-295ce2cca898)
+
 ## * Mage Flame
 > Fliegende Fackel
 ![638101901820668881](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/cf1f7e03-d8f9-48a1-a94b-8cec899db129)
@@ -103,4 +107,26 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 ## * Item Physics Full
 > Items und Blöcke fallen auf den Boden anstatt zu schweben.
 
+## * Horses can Swim
+> Pferde sinken nich mehr im Wasser.
+![638355712677673066](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/b4ff62a1-00d6-435c-acad-439b75d50ae7)
 
+## * Friendly Fire
+> Verhindert dass man befreundeten Mobs schaden zufügt.
+![636172664095122503](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/10136e62-b90e-4391-9c7e-42c6b7664109)
+
+## * End Remastered
+> Man erreicht das ende nun indem man 9 verschiedene Enderaugen findet.
+![4jxp3tk](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8a0d4fd6-206f-4004-a7da-bd854c6ece60)
+
+## * Domestication Innovation
+> Fügt Betten für Haustiere hinzu. Durch diese Betten respawnen sie und sterben nicht permanent. Ausserdem gibt es Anhänger welche die Haustiere stärker machen.
+![wolf_bed_0](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/21b89262-44e5-453c-9ddc-27b9a7980d09)
+
+## * Cycle Paintings
+> Man kann durch die Gemälte durchschalten mit rechtsklick und einer leeren Hand.
+![a](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/c1115638-fe5e-42f2-b463-b8ab23bb95d0)
+
+## * Crafting Tweaks
+> Buttons im Crafting Menü um die Items auszugleichen, etc.
+![ctbalance](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/a4791b41-6f66-4291-ab08-95c54319d02d)
