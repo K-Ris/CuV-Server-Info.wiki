@@ -10,9 +10,9 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Viele neue Gegenstände wie Globus, Lampen, Säcke etc.
 ![ZpeKQZQ](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/06bb5814-8586-4093-a061-83229eb9418c)
 
-## * Paraglider
-> Ein Paragleiter mit Ausdauersystem welches man mit Spiritorbs erweitern kann.
-![2020-08-19-23_32_12-000141](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8bacf344-409b-48ed-8bdf-9028cd6f7b91)
+## * Connectible Chains
+> Man kann Zäune mit Ketten verbinden.
+![2022-01-14_22 03 12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8d1e84e0-35c6-41e3-b28f-a0a03cac2575)
 
 ## * Physics Mod
 > Gegner zerspringen beim Tod, Regen ist realistischer und es gibt mehr Partikel.
@@ -21,7 +21,6 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 ## * Pierce Arrow
 > Pfeile bleiben stecken
 ![2021-07-17_19](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/98bc8754-07ac-4684-bec5-9f1d27b8d4cf)
-
 
 ## * Sophisticated Backpacks
 > Rucksäcke welche man mit modulen aufrüsten kann.
@@ -35,10 +34,17 @@ Beschreibt Mods welche das Verhalten von Minecraft ändern oder neue Funktionen 
 > Pferderüstung kann man damit verzaubern.
 ![shinyhorses0](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/581b40d7-2dae-4217-9dac-3c9d9d34c914)
 
+## * Immersive Aircraft
+> Flugzeuge, Luftschiffe etc.
+![screen1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8ff193f7-6aa2-4fbf-bd6d-a6b614e410fc)
 
-## * Connectible Chains
-> Man kann Zäune mit Ketten verbinden.
-![2022-01-14_22 03 12](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8d1e84e0-35c6-41e3-b28f-a0a03cac2575)
+## * Man of many Planes
+> Addon für Immersive Aircraft
+![screen1-1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4dc5e09f-7924-4866-a638-34c987c901c0)
+
+## * Paraglider
+> Ein Paragleiter mit Ausdauersystem welches man mit Spiritorbs erweitern kann.
+![2020-08-19-23_32_12-000141](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8bacf344-409b-48ed-8bdf-9028cd6f7b91)
 
 ## * Small Ships
 > Viele verschiedene Schiffe welche man mit Kannonen beladen kann.
