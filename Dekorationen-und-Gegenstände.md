@@ -2,6 +2,11 @@
 > Fügt Picknikkorb hinzu um essen mitzunehmen.
 ![c02a85163ff0cda0d3b5ae2f7f1015638348f2b2](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ee1589b0-87e8-4150-b73f-f6998f1163e3)
 
+## * Chimes
+> Verschiedene Windspiele.
+![GDC5jix](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/268a4f17-1e3e-4745-9e92-21bf680c790f)
+
+
 ## * Macaw's Fences and Walls
 > Verschiedene Arten von Zäunen, auch Stacheldraht ist dabei!
 ![gBbFK1h](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/b8a9f54a-f713-4a1e-bb05-6bbfebe50ad6)
