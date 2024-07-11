@@ -79,3 +79,18 @@
 ## * Medieval Buildings (end)
 > Mittelalter Gebäude für das Ende
 ![medieval-buildings](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4132ab79-85f4-419a-9a99-c3244ebca13e)
+
+## * Hopo Better Mineshaft
+> Sehr tiefe Mienenschäfte
+![acaciaedit](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/4e851d93-5758-4fac-9886-3759b9022a59)
+
+## * Explorify
+> Ruinen, Gebäude etc.
+![guidepost](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/490a23fc-37df-44c7-a9bc-2ca90eb6ac47)
+
+## * Dungeons Enhanced
+> Interessante Gebäude und Ruinen
+![black_citadel](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/04d9bbad-87f1-4296-82d8-c228afa9c92b)
+
+## * Dungeons and Taverns
+> Fügt eine Taverne/ein Gasthaus hinzu indem man eine Karte zu verschiendene Dungeons finden kann.
