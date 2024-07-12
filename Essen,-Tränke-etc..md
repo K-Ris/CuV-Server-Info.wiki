@@ -38,3 +38,7 @@
 > Addon für Farmers Delight. Fügt Rezepte von der The Aether mod hinzu.
 ![aether_delight_main](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/8761ed39-afc7-4ce7-9fc6-773896ee0227)
 
+## * Twilight's Flavours & Delight
+> Addon für Farmers Delight. Nahrung aus der Twilight Dimension können damit verarbeitet werden.
+![demo](https://github.com/user-attachments/assets/27610cf1-68a4-4e1c-867c-87c35ea975ab)
+
