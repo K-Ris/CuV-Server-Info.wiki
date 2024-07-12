@@ -1,3 +1,8 @@
+## * Twilight Forest
+> Zwielicht Dimension mit verschiedenen Bossen welche in einer bestimmten Reihenfolge besiegt werden müssen.
+![waterside-tower](https://github.com/user-attachments/assets/841fd1e0-27e5-4e83-9f92-6d028ffa0e2a)
+
+
 ## * Deeper and Darker
 > Das portal in der Antiken Stadt kann geöffnet werden und führt in die Wardendimension.
 ![ancient-temple-1](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/bad5c507-9ae1-4c94-9cda-14ffad534824)
