@@ -140,5 +140,12 @@ https://www.curseforge.com/minecraft/mc-mods/allurement
 > Fügt verschiedene Arten von Wölfen hinzu.
 ![all-dogs](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/74b9f986-5a62-4a27-841b-e10f6f5dd7ee)
 
+## * Waystones
+> Fügt Säulen hinzu welche ein Gebiet benennen.
+![screenshotwaystones](https://github.com/user-attachments/assets/74586506-506d-4364-a33c-81b21eb0bcb4)
+
+## * Minecolonies
+> Man kann eine Stadt aufbauen. Die Bewohner helfen mit beim Aufbau und können Berufe erlernen.
+![screenshot3](https://github.com/user-attachments/assets/ebcbf5a9-a2b8-474b-85dc-2a572b896cd0)
 
 
