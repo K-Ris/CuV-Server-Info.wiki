@@ -1,3 +1,7 @@
+## * Modular Golems
+> Man kann damit eigene Golems aus verschiedene Materialien erzeugen und diese ausrüsten.
+![golem_vn](https://github.com/user-attachments/assets/121ff414-8e4e-4af1-967b-b084da0cbd09)
+
 
 ## * Plenty of Golems
 > Fügt viele verschiedene Golems hinzu welche man aus unterschiedlichen Materialien herstellen kann.
