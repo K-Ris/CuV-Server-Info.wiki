@@ -102,3 +102,6 @@
 > Spawned große Dungeons im nether.
 ![unknown](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1e1e2d88-e32d-4184-9446-153ca8ded0e4)
 
+## * Integrated Dungeons and Structures
+> Überarbeitet Dungeons und fügt Schlösser auf der Oberfläche hinzu.
+![bannerthing](https://github.com/user-attachments/assets/c08635c6-5680-408c-a39b-91933f64bb69)
