@@ -86,4 +86,11 @@
 > Spawned Bosse welche Namen tragen und schwer zu killen sind.
 ![163560063-65ac1641-3370-4703-9af6-3b5fad3c54a3](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/f40fc148-ea96-43e7-b08b-6eb17cf236aa)
 
+## * Resource Ghouls
+> Zombies welche mit Erzen übersäht sind und diese droppen wenn sie sterben.
+![oL2eA8B](https://github.com/user-attachments/assets/ac4dcccc-72f1-4b96-8725-a2990bad1ee5)
+
+## * Enders Cataclysm
+> Fügt starke Bosse mit eigenen Bewegungsabläufen hinzu.
+![2021-12-02_10](https://github.com/user-attachments/assets/37e820f8-f8ee-4afc-a8fe-540eac62b14b)
 
