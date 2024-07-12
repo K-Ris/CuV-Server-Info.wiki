@@ -36,3 +36,7 @@
 ## * Enchantment Descriptions
 > Fügt Beschreibungen zu Verzauberungen hinzu.
 ![enchanted_item](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/deca3700-d94a-488e-8aea-904cfec43a6a)
+
+## * Ping Wheel
+> Man kann seine Position markieren.
+![in-game-screenshot](https://github.com/user-attachments/assets/8a4e24a8-e9eb-46d8-9446-5919852fa197)
