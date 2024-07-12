@@ -148,4 +148,18 @@ https://www.curseforge.com/minecraft/mc-mods/allurement
 > Man kann eine Stadt aufbauen. Die Bewohner helfen mit beim Aufbau und können Berufe erlernen.
 ![screenshot3](https://github.com/user-attachments/assets/ebcbf5a9-a2b8-474b-85dc-2a572b896cd0)
 
+## * Iron's Spells 'n Spellbooks
+> Große Magiemod welche Zaubersprüche hinzufügt die man im Kampf verwenden kann.
+![2023-04-28_17](https://github.com/user-attachments/assets/2acb5612-37ad-4e58-992e-1f3153999012)
+
+## * Healing Campfire
+> Spieler und Helferlein werden um das Lagerfeuer herum geheilt.
+![637047108987044666](https://github.com/user-attachments/assets/745e4730-8868-468d-adf9-b80d0a0d795f)
+
+## * Fire Arrows
+> Bögen mit Flame Verzauberung zünden jetzt auch die Umgebung an.
+
+## * Exposure
+> Fügt eine Kamera hinzu und die Möglichkeit Bilder zu erzeugen und aufzuhängen.
+![aged](https://github.com/user-attachments/assets/5e2b6c1d-6b31-4c51-95fc-53b665d0594e)
 
