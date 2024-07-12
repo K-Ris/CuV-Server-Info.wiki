@@ -27,6 +27,11 @@
 > Fügt 4 neue Portraits hinzu
 ![638519313295455058](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/67b4a997-3d5b-435f-af13-fd429f08938a)
 
+## * Decorative Storage
+> Man kann erze und andere gegenstände in blöcke zusammenfassen.
+![decostorage_page_mine](https://github.com/user-attachments/assets/106b1533-827e-4feb-bd84-9c2efde06797)
+
+
 ## * Lucky's Blocky Siege
 > Kannonen, Balisten, Sprengstoffe.
 ![all_weapons](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/e419cd85-f08f-4c23-baa0-b030baf23a31)
