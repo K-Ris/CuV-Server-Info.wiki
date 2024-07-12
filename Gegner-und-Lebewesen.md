@@ -94,3 +94,5 @@
 > Fügt starke Bosse mit eigenen Bewegungsabläufen hinzu.
 ![2021-12-02_10](https://github.com/user-attachments/assets/37e820f8-f8ee-4afc-a8fe-540eac62b14b)
 
+## * Call of Yucatán
+> Erzeugt neue Pyramiden im Jungle mit Bossgegner und Rätseln.
