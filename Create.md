@@ -13,3 +13,8 @@ Create ist eine große mod welche viele Maschienen, Züge und Gegenstände hinzu
 ## * Create Misc & Things
 > Verschiedene Create Maschinen wie ein Sprinkler und ein kleiner Ballon.
 ![2023-09-03_16](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/bf918cdb-490e-4b93-9672-073f82eb98a1)
+
+## * Create: Wizardry
+> Man kann items für die Mod Iron's Spellbooks erzeugen.
+![arcaneessencerecipe](https://github.com/user-attachments/assets/3b90de67-2be4-4d9d-8d11-771f2f5bacd1)
+
