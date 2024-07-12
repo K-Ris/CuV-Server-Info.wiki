@@ -109,3 +109,7 @@
 ## * Create: Structures Arise
 > Verschiedene Gebäude mit Geräten der Create mod.
 ![](https://media.forgecdn.net/attachments/856/492/arise13.webp)
+
+## * ChoiceTheorem's Overhauled Village
+> Überarbeitet Villages mit vielen neuen Gebäuden.
+![screenshot_18](https://github.com/user-attachments/assets/c2854167-0205-435f-b499-0c0523c10086)
