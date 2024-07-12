@@ -105,3 +105,7 @@
 ## * Integrated Dungeons and Structures
 > Überarbeitet Dungeons und fügt Schlösser auf der Oberfläche hinzu.
 ![bannerthing](https://github.com/user-attachments/assets/c08635c6-5680-408c-a39b-91933f64bb69)
+
+## * Create: Structures Arise
+> Verschiedene Gebäude mit Geräten der Create mod.
+![](https://media.forgecdn.net/attachments/856/492/arise13.webp)
