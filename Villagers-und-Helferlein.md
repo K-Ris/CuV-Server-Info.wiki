@@ -24,3 +24,7 @@
 ## * Hamsters Plus
 > Hamster spawnen. Hamsterräder sind auch inkludiert.
 ![aG0PR64](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/ad00b4ab-0930-44a9-b47b-57466a009150)
+
+## * Kobolds!
+> Spawned Kobolde under der Erde, diese geben Geschenke wenn man mit ihnen interagiert und es gibt auch Kobolddörfer.
+![kobold-kids](https://github.com/user-attachments/assets/410ec9e3-2454-4a15-be0e-62122085949b)
