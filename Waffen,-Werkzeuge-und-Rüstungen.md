@@ -12,11 +12,6 @@ Mods für Waffen, Werkzeuge und Rüstugen.
 > Sind einfach verschiedene Waffen.
 ![screenshot-2023-11-02-211446](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/1df49ea0-d3bb-4c7e-b9eb-e2cc7c0ed655)
 
-## * Useless Swords
-> Viele verschiedene arten von schwertern welche aus verschiedenen materialien sind wie Kakteen etc.
-![image2](https://github.com/user-attachments/assets/7fdd957e-c655-4f39-80e5-6c29f12c337b)
-
-
 ## * Immersive Armors
 > Rüßtungen aus verschiedenen Materialien wie Holz, Knochen etc.
 ![banner](https://github.com/K-Ris/CuV-Server-Info/assets/19341384/734f21ea-127f-494e-894e-8ac3e5b58ffe)
