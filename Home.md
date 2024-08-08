@@ -15,3 +15,7 @@ Dungeons erkunden:
 
 Netheritrüstung bauen:
 
+Alex's Caves erkunden:
+
+Evoker in Illager Mansion besiegen:
+
